@@ -1,0 +1,76 @@
+/* 全局 */
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at 20% 20%, #0a001f, #000000 80%);
+  color: #e0dfff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* 顶部标题区 */
+header {
+  padding: 60px 20px 40px;
+  background: linear-gradient(90deg, rgba(110,0,255,0.3), rgba(255,0,170,0.3));
+  box-shadow: 0 0 25px rgba(140, 0, 255, 0.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 80%;
+  height: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, #a06bff, transparent);
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #b084ff, 0 0 20px #ff5ffb;
+}
+
+p {
+  font-size: 1.1em;
+  color: #d5c9ff;
+}
+
+/* 图片展示区 */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 15px rgba(150, 100, 255, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 30px #c471ff, 0 0 60px #6d00ff;
+  filter: brightness(1.2);
+}
+
+/* 页脚 */
+footer {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  font-size: 0.9em;
+  color: #bbb;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
